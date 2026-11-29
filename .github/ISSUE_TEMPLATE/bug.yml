@@ -11,16 +11,17 @@ body:
     attributes:
       label: Luff version
       description: Found in Settings > About.
-      placeholder: "0.9.13"
+      placeholder: "0.9.23"
     validations:
       required: true
   - type: dropdown
     id: windows
     attributes:
-      label: Windows
+      label: System
       options:
         - Windows 11
         - Windows 10
+        - macOS
         - Other
     validations:
       required: true
@@ -28,6 +29,7 @@ body:
     id: install
     attributes:
       label: Installed or portable
+      description: Pick Installed on a Mac.
       options:
         - Installed
         - Portable
